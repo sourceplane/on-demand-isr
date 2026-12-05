@@ -4,7 +4,7 @@ On-demand incremental static regeneration — this repository's own GitHub
 issues as pages, each issue a page with its comments and its Markdown and
 code highlighted — on **Cloudflare Workers + Static Assets** through
 [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare), built from
-Vercel's [On-Demand ISR](https://vercel.com/templates/next.js/on-demand-incremental-static-regeneration)
+Vercel's On-Demand ISR
 template, [vercel/on-demand-isr](https://github.com/vercel/on-demand-isr) (MIT —
 `apps/web/LICENSE.md`). Every page, and every read of GitHub behind it, is
 cached with `"use cache"` in an **R2 bucket** that Terraform provisions per
